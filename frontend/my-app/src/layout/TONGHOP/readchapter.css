@@ -1,0 +1,113 @@
+.read-chapter-page-wrapper {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 1px 0; 
+    background-image: url('https://i.pinimg.com/1200x/76/2c/b5/762cb54fb83dd24ec347135bb3461eb5.jpg'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed; /* Giữ ảnh cố định khi cuộn trang */
+}
+/* Container bao bọc toàn bộ trang đọc truyện */
+.read-chapter-container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fbf6ec; /* Màu giấy nền ngả vàng bảo vệ mắt */
+    color: #222;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Thanh điều hướng Breadcrumb trên cùng */
+.read-breadcrumb {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.read-breadcrumb a {
+    color: #e57373;
+    text-decoration: none;
+}
+
+.read-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+/* Tiêu đề chương truyện */
+.chapter-main-title {
+    text-align: center;
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.book-sub-title {
+    text-align: center;
+    font-style: italic;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Thanh điều hướng chọn chương (Trước / Chọn / Sau) */
+.chapter-navigation-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+}
+
+/* Điều hướng phía dưới chân trang thì đổi border lên trên */
+.nav-bottom {
+    margin-top: 30px;
+    border-bottom: none;
+    border-top: 1px solid #ddd;
+    padding-top: 25px;
+}
+
+/* Nút chuyển chương */
+.btn-nav-chapter {
+    padding: 8px 16px;
+    background-color: #e57373;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.btn-nav-chapter:hover:not(:disabled) {
+    background-color: #d35f5f;
+}
+
+.btn-nav-chapter:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+/* Ô Dropdown chọn chương nhanh */
+.chapter-select-box {
+    padding: 6px 12px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    outline: none;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* KHÔNG GIAN NỘI DUNG CHỮ CỦA TRUYỆN */
+.chapter-reading-content {
+    font-size: 18px;
+    line-height: 1.8;
+    white-space: pre-wrap; /* Giữ nguyên các đoạn xuống dòng của tác giả */
+    min-height: 400px;
+    padding: 10px 5px;
+    color: #2b2b2b;
+    text-align: justify; /* Căn đều hai bên đọc cho đỡ mỏi mắt */
+}

@@ -1,0 +1,170 @@
+/* ==================== CẤU TRÚC CHUNG ==================== */
+.manager-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* ==================== VÙNG 1: TÌM KIẾM & BẢNG SÁCH ==================== */
+.search-box-wrapper {
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #e0e0e0;
+}
+
+.search-box-wrapper h3 {
+    margin-top: 0;
+    color: #002b49;
+}
+
+.search-controls {
+    margin-bottom: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-input {
+    padding: 8px;
+    width: 300px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.search-input:focus {
+    border-color: #007bff;
+}
+
+/* Buttons */
+.btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.btn-primary { background: #007bff; color: #fff; }
+.btn-primary:hover { background: #0056b3; }
+
+.btn-secondary { background: #6c757d; color: #fff; }
+.btn-secondary:hover { background: #5a6268; }
+
+.btn-success { background: #28a745; color: #fff; }
+.btn-success:hover { background: #218838; }
+
+.btn-warning { background: #ffc107; color: #000; }
+.btn-warning:hover { background: #e0a800; }
+
+.btn-danger { background: #dc3545; color: #fff; }
+.btn-danger:hover { background: #c82333; }
+
+/* Bảng hiển thị sách */
+.books-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.books-table th {
+    background: #002b49;
+    color: #fff;
+    text-align: left;
+    padding: 12px 10px;
+    border: 1px solid #ddd;
+}
+
+.books-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.books-table tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* ==================== VÙNG 2: CHI TIẾT & CHƯƠNG ==================== */
+.detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    border-top: 2px solid #002b49;
+    padding-top: 20px;
+}
+
+.form-panel, .list-panel {
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+.panel-title-orange { color: #ff8c00; margin-top: 0; }
+.panel-title-blue { color: #17a2b8; }
+.panel-title-dark { color: #002b49; margin-top: 0; }
+
+/* Cấu trúc Form nhập liệu */
+.meta-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.meta-form label {
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.meta-form input, .meta-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.form-row-inline {
+    display: flex;
+    gap: 10px;
+}
+
+/* Danh sách chương */
+.chapters-scroll-box {
+    max-height: 550px;
+    overflow-y: auto;
+    padding-right: 5px;
+}
+
+.chapter-item-card {
+    padding: 12px;
+    border: 1px solid #eee;
+    border-radius: 4px;
+    background: #fdfdfd;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.02);
+}
+
+.chapter-view-mode {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chapter-edit-mode {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.action-group {
+    display: flex;
+    gap: 6px;
+}

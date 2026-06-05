@@ -1,0 +1,114 @@
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  font-family: sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background-image: url('https://i.pinimg.com/736x/92/a2/9e/92a29e4e87fd331bdcd637bd98068133.jpg'); 
+  background-size: cover;      /* Ảnh phủ kín toàn bộ sidebar */
+  background-position: center; /* Căn giữa ảnh */
+  background-repeat: no-repeat; /* Không lặp lại ảnh */
+ 
+  color: white;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  border-right: 1px solid #74c0fc;
+  overflow-y: auto;
+}
+
+.sidebar p {
+  cursor: pointer;
+  margin: 5px 0;
+  padding: 12px 15px;
+  border: 1px solid #74c0fc; /* Viền xanh nhạt bao quanh từng ô */
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  background-color: white;
+  color: #003049;
+}
+
+.sidebar p:hover {
+  background-color: #e7f5ff; /* Màu nền xanh rất nhạt khi hover */
+  color: #003049;
+  transform: translateX(5px);
+}
+.sidebar p i {
+  margin-right: 10px;
+  width: 20px;
+  text-align: center;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f5f5;
+  overflow-y: auto; 
+  height: 100vh;
+}
+
+/* Form */
+.add-book-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.add-book-form input,
+.add-book-form textarea {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.add-book-form textarea {
+  grid-column: span 2;
+}
+
+/* Button */
+.btn-add {
+  grid-column: span 2;
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: red;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* Table */
+.book-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.book-table th,
+.book-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.book-table th {
+  background: #003049;
+  color: white;
+}

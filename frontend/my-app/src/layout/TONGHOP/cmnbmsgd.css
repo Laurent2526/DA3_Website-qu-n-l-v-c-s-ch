@@ -1,0 +1,287 @@
+/* ==========================================================================
+   1. TỔNG THỂ TRANG (BACKGROUND & LAYOUT)
+   ========================================================================== */
+.page-container {
+  min-height: 100vh;
+  padding: 40px 12%; /* Tăng lề hai bên một chút cho thoáng giống mẫu */
+  background-image: url('https://i1-e.pinimg.com/1200x/0f/2a/33/0f2a33ae098f67bc51f7092ce60f9b00.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Khung bọc hàng ngang chứa Ảnh bìa độc lập và Card thông tin */
+.book-header-container {
+  display: flex;
+  align-items: stretch;
+  gap: 50px; /* Khoảng cách giữa ảnh và khối trắng */
+  margin-bottom: 40px;
+}
+
+/* ==========================================================================
+   2. KHỐI TRÁI - ẢNH BÌA SÁCH (ĐỨNG ĐỘC LẬP)
+   ========================================================================== */
+.lesson-cover {
+  flex-shrink: 0; /* Giữ cố định kích thước ảnh không bị bóp méo */
+  display: flex;
+}
+
+.lesson-cover img {
+  width: 280px; /* Độ rộng vừa vặn với tỷ lệ ảnh mẫu */
+  height: 100%;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15); /* Đổ bóng mịn màng lên hình nền */
+  display: block;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   3. KHỐI PHẢI - THẺ TRẮNG CHỨA THÔNG TIN CHI TIẾT
+   ========================================================================== */
+.main-content-card {
+  flex: 1; /* Tự động giãn rộng chiếm trọn không gian bên phải */
+  background: rgba(255, 255, 255, 0.98); /* Nền trắng mịn màng */
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.lesson-info h1 {
+  color: #b8525a; /* Màu hồng đậm tinh tế cho tiêu đề chính */
+  font-size: 32px;
+  margin-top: 0;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Cấu trúc hiển thị các dòng thông tin */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.info-grid p {
+  margin: 0;
+  font-size: 16px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.info-grid strong {
+  color: #222;
+  display: inline-block;
+  width: 100px; /* Tạo độ thẳng hàng cho phần tiêu đề mục */
+}
+
+/* Khu vực nút bấm */
+.lesson-buttons {
+  margin-top: 40px;
+  display: flex;
+  gap: 15px;
+}
+
+.btn-read, .btn-save {
+  padding: 12px 50px; /* Tăng padding để nút dài tự nhiên thay vì kéo dãn hết cỡ */
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Nút Đọc ngay - Hồng đậm */
+.btn-read {
+  background-color: #d66d75; 
+  color: white;
+}
+
+/* Nút Lưu - Hồng nhạt hơn một chút */
+.btn-save {
+  background-color: #e57373; 
+  color: white;
+}
+
+.btn-read:hover, .btn-save:hover {
+  opacity: 0.9;
+  transform: translateY(-1px); /* Hiệu ứng nổi nhẹ khi di chuột */
+}
+
+/* ==========================================================================
+   4. PHẦN NỘI DUNG PHỤ PHÍA DƯỚI (TÓM TẮT, DANH SÁCH & THẢO LUẬN)
+   ========================================================================== */
+.secondary-content {
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Đồng bộ tiêu đề các section bên dưới */
+.secondary-content h2 {
+  color: #d66d75;
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #f5f5f5;
+  letter-spacing: 0.5px;
+}
+
+/* Khối nội dung tóm tắt */
+.summary-section {
+  margin-bottom: 40px;
+}
+
+.summary-section p {
+  color: #555;
+  line-height: 1.7;
+  font-size: 15px;
+  margin: 0;
+}
+
+/* Khối thảo luận bình luận */
+.comment-section {
+  margin-top: 40px;
+}
+
+.comment-section p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 15px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: #fafafa;
+  font-family: inherit;
+  font-size: 15px;
+  color: #333;
+  resize: vertical; /* Chỉ cho kéo giãn theo chiều dọc, tránh vỡ layout */
+  box-sizing: border-box;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea:focus {
+  border-color: #d66d75; /* Đổi màu viền khi bấm vào gõ chữ */
+  background-color: #fff;
+}
+
+.btn-submit {
+  background-color: #d66d75;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 15px;
+  margin-bottom: 8px;
+  transition: opacity 0.2s;
+}
+
+.btn-submit:hover {
+  opacity: 0.9;
+}
+
+.comment-section small {
+  display: block;
+  color: #888;
+  font-size: 13px;
+}
+
+/* ==========================================================================
+   5. RESPONSIVE (TỐI ƯU GIAO DIỆN TRÊN ĐIỆN THOẠI / MÀN HÌNH NHỎ)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .page-container {
+    padding: 20px 5%;
+  }
+  
+  .book-header-container {
+    flex-direction: column; /* Trên điện thoại sẽ tự xếp dọc chồng lên nhau */
+    align-items: center;
+    gap: 30px;
+  }
+  
+  .lesson-cover img {
+    width: 220px; /* Thu nhỏ ảnh trên mobile */
+  }
+  
+  .main-content-card {
+    width: 100%;
+    padding: 25px;
+  }
+  
+  .lesson-buttons {
+    flex-direction: column; /* Nút bấm xếp dọc trên mobile */
+  }
+  
+  .btn-read, .btn-save {
+    width: 100%;
+    padding: 12px;
+  }
+  
+  .secondary-content {
+    padding: 25px;
+  }
+}
+/* ==========================================================================
+   6. BỔ SUNG: CẤU TRÚC DANH SÁCH CHƯƠNG (SẠCH SẼ - KHÔNG INLINE STYLE)
+   ========================================================================== */
+.chapters-section {
+  margin-bottom: 30px;
+}
+
+.chapter-list {
+  margin-top: 15px;
+}
+
+/* Thẻ bọc ngoài của mỗi dòng chương truyện */
+.chapter-item-link {
+  padding: 12px 10px;
+  border-bottom: 1px dashed #ddd;
+  cursor: pointer;
+  background-color: transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hiệu ứng hover hoàn toàn bằng CSS */
+.chapter-item-link:hover {
+  background-color: #fafafa;
+  padding-left: 15px; /* Đẩy nhẹ chữ sang phải tạo cảm giác mượt mà */
+}
+
+/* Số chương (Chương 1, Chương 2,...) */
+.chapter-item-link strong {
+  color: #333;
+}
+
+/* Tên tiêu đề của chương */
+.chapter-title-text {
+  color: #0d0d0d;
+  margin-left: 5px;
+}
+
+/* Hiệu ứng hover riêng cho tên tiêu đề chương */
+.chapter-item-link:hover .chapter-title-text {
+  color: #b8525a; /* Đổi sang tông hồng đậm đồng bộ khi hover */
+  text-decoration: none;
+}
+
+/* Text thông báo khi sách chưa có chương nào */
+.no-chapter-text {
+  font-style: italic;
+  color: #888;
+}
